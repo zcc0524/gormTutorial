@@ -12,7 +12,7 @@ type Books struct {
 	Name string
 }
 
-func main() {
+func main3() {
 	mysqlDSN := "torres:2xqGcet2UPfAGqAf@tcp(mysql.sqlpub.com:3306)/hello_mysql"
 	db, err := gorm.Open(mysql.Open(mysqlDSN), &gorm.Config{})
 	if err != nil {
